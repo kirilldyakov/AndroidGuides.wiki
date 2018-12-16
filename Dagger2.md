@@ -11,3 +11,8 @@ https://proandroiddev.com/mvp-architecture-with-kotlin-dagger-2-retrofit-rxandro
 MVP Architecture with Kotlin — Dagger 2, Retrofit, RxAndroid and DataBinding
 (https://github.com/gahfy/Feed-Me)
 
+https://medium.com/mindorks/kotlin-mvp-dagger-2-retrofit-sample-android-application-e6fe3af7acd
+Kotlin + MVP + Dagger 2 + Retrofit = Sample Android Application
+
+
+
