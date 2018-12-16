@@ -14,5 +14,5 @@ MVP Architecture with Kotlin — Dagger 2, Retrofit, RxAndroid and DataBindi
 https://medium.com/mindorks/kotlin-mvp-dagger-2-retrofit-sample-android-application-e6fe3af7acd
 Kotlin + MVP + Dagger 2 + Retrofit = Sample Android Application
 
-
-
+https://dataart.ru/news/dagger-2-lechim-zavisimosti-po-metodike-google/
+Dagger 2. Лечим зависимости по методике Google
