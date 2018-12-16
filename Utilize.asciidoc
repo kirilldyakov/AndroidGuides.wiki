@@ -1,0 +1,4 @@
+Утилитарные задачи
+
+Android Fingerprint API: приделываем аутентификацию по отпечатку
+https://habr.com/company/e-Legion/blog/317706/
