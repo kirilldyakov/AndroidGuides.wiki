@@ -2,3 +2,6 @@
 
 Android Fingerprint API: приделываем аутентификацию по отпечатку
 https://habr.com/company/e-Legion/blog/317706/
+
+AccountManager wrapper with an easier API and RxJava support
+https://gist.github.com/iffa/07fbf982d13a585b3c728123cb282f4a
